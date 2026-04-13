@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"caleb_SmartAssistant","l":"ChatSession"},{"p":"caleb_SmartAssistant","l":"Main"},{"p":"<Unnamed>","l":"Main"},{"p":"caleb_SmartAssistant","l":"MessageAnalyzer"}];updateSearchResults();
